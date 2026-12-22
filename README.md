@@ -18,6 +18,8 @@
 For AqualinkD
 
 - [Raspberry Pi Zero Cases](./AqualinkD%20-%20Pi%20Zero%20Cases/)
+- [Raspberry Compute Module Indoor Cases](./AqualinkD%20-%20CM%20Indoor%20Cases/)
+- [Raspberry Compute Module Outdoor Mounts](./AqualinkD%20-%20CM%20Outdoor%20Mounts/)
 
 For AquachemD
 
