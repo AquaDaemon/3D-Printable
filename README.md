@@ -17,12 +17,12 @@
 
 For AqualinkD
 
-- [Raspberry Pi Zero Cases](./AqualinkD%20Pi%20Zero%20Cases/)
+- [Raspberry Pi Zero Cases](./AqualinkD%20-%20Pi%20Zero%20Cases/)
 
 For AquachemD
 
-- [IPS Flow Cell Cover](./IPS%20Flow%20Cell%20Cover)
-- [IPS Filter Mount](./IPS%20Filter%20Mount/)
+- [IPS Flow Cell Cover](./AquachemD%20-%20IPS%20Flow%20Cell%20Cover)
+- [IPS Filter Mount](./AquachemD%20-%20IPS%20Filter%20Mount/)
 
 
 
