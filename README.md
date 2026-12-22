@@ -43,7 +43,7 @@ You are free to:
 
 If you would like to manufacture and sell parts based on an AquaDaemon design, please contact the project maintainers for permission.
 
-See [LICENSE](LICENSE) for the license notice and the [CC BY-NC 4.0 legal code](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
+See [LICENSE](LICENSE.md) for the license notice and the [CC BY-NC 4.0 legal code](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 Individual files or directories may specify different licensing terms. Where a different license is intended, it will be explicitly stated in the relevant file or directory.
 
